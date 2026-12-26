@@ -31,7 +31,7 @@ Until you have picked a save, the folder is `C:\M2EX\mods\EBII-rome\saves`.
 
 ## What it shows
 
-- **Eligible for office**: every living Roman general or family member who is eligible for an office, and which one. Candidates for quaestor also carry their Roman Military Service level, 0 to III. The line below the list gives the autumn turn to have them in Rome by.
+- **Eligible for office**: every living Roman general or family member who is eligible for an office, and which one. Candidates for quaestor also carry their Roman Military Service level, 0 to III. The line below the list gives the autumn turn to have them in Rome by. In autumn, a shaded location means the man is not in Roma.
 - **Praetors and propraetors**, and **Consuls and proconsuls**: longest in office first, with the years served, the winter the term ends and the turns left. Shaded rows leave office within a year.
 
 Each man is listed with the name the game shows, the name to use in the console, his age and where he is.
